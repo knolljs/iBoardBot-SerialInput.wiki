@@ -1,0 +1,1 @@
+The purpose of this project was to familiarize myself with the iBoardBot and write preliminary code in order to prepare myself for later combining the iBoardBot with a flex sensor glove wirelessly. 
