@@ -4,4 +4,4 @@ The JJRobots brain shield has many different chips, inputs, and outputs. The cod
 
 The A4988 stepper motor driver:
 
-![A4988 Stepper Motor Driver](https://i.imgur.com/a1TeKTx.png)
+![A4988 Stepper Motor Driver](https://i.imgur.com/lVZKgEw.png)
