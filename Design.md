@@ -3,3 +3,5 @@ For initial setup, JJRobots has provided a thorough instruction set that can be 
 The JJRobots brain shield has many different chips, inputs, and outputs. The code I wrote uses the A4988 stepper motor drivers. JJRobots code heavily relies on the ESP12-E wifi module but I didn't use that chip so I will not go into much detail about that here.
 
 The A4988 stepper motor driver:
+
+![A4988 Stepper Motor Driver](https://imgur.com/a/hGhpW)
