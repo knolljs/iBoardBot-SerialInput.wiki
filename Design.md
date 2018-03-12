@@ -9,4 +9,5 @@ The A4988 stepper motor driver:
 The enable pin is active low. This means that in order to enable the stepper motors, you must set this pin to LOW. The direction pin will set the direction that the motor rotates. The step pin should be alternated between HIGH and LOW with delays in between. The length of the delays will control the speed of the motor. The micro step pins(ms1-ms3) are very important for allowing the motor to run smoothly. Setting them all high will allow the motor to go into 16th step mode. This means that for every one step, the motor will actually step 16 times. Full step mode makes the motors very noisy. The different micro step modes can be created by setting the pins according to the truth table below.
 
 Truth Table for Micro Step pins:
+
 ![Micro Step Truth Table](https://i.imgur.com/C3Wnfr8.png)
