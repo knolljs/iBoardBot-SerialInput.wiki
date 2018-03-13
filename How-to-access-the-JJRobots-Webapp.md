@@ -1,0 +1,6 @@
+1. Download the code that can be found in the code section of this GitHub under the references directory. Make sure all the files are .ino except for the configuration file which should be saved in the same directory as a .h file. To save it as a .h file, simply open it in a text editor and save it as configuration.h.
+2. Compile and download the code to the Arduino Leonardo. Make sure you are still on your "usual" wifi at this point.
+3. Wait for the flashing light to come on and then go to this link: http://ibbapp.jjrobots.com/wizard/wizard.php
+4. Once you are at that link, switch over to the JJROBOTS_IBB wifi and use the password 87654321. 
+5. Go back to the link above that should already be open. Click the green button that says "Let's Go" at the bottom. It will then prompt you for the SSID and Password for the wifi you want to use. THIS WIFI MUST NOT HAVE A FIREWALL. If it does, it will appear to connect but the light will continue to flash and you will not be able to move on to the next step. If your only available wifi has a firewall, open up a Hotspot on your laptop or phone and use that instead.
+6. It will then ask you to register your iBoardBot with your RegKey. Type that in and fill out the other remaining fields and it will bring you to the WebApp page.
