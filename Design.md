@@ -11,3 +11,5 @@ The enable pin is active low. This means that in order to enable the stepper mot
 Truth Table for Micro Step pins:
 
 ![Micro Step Truth Table](https://i.imgur.com/C3Wnfr8.png)
+
+As far as the code design goes, I wrote different functions for drawing horizontal, vertical, and diagonal lines. I then used them in combination to create the different characters. I also created functions to set the servos to draw, move and erase mode. All of these functions would be useful if more characters needed to be added.
